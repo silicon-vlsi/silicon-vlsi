@@ -58,6 +58,10 @@ This repo mostly hosts courses and projects from the [Advanced VLSI Lab](https:/
 - [Introduction to CocoTB](https://github.com/silicon-vlsi/Intro2Cocotb)
 
 # External Reseources
+
+- JKU courses
+  - [Analog Circuit Design](https://iic-jku.github.io/analog-circuit-design/aicd.html)
+
 - [Universalization of IC Design in CASS](https://unic-cass.github.io/): Excellent resource of open-source training material.
 - [IHP Analog Academy](https://github.com/IHP-GmbH/IHP-AnalogAcademy)
 - [GIAN Workshop 2024 IIT-BBS by Steve Hoover](https://github.com/silicon-vlsi/gian-course-2024-IITBBS)

@@ -60,6 +60,7 @@ This repo mostly hosts courses and projects from the [Advanced VLSI Lab](https:/
 # External Reseources
 
 - JKU courses
+  - [VLSI Design](https://iic-jku.github.io/vlsi-design/)
   - [Analog Circuit Design](https://iic-jku.github.io/analog-circuit-design/aicd.html)
 
 - [Universalization of IC Design in CASS](https://unic-cass.github.io/): Excellent resource of open-source training material.
